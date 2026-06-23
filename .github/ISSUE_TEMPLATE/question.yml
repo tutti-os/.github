@@ -1,0 +1,19 @@
+name: Question
+description: Ask a question about using or contributing to the project.
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What would you like to know?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Add links, examples, or what you have already tried.
+    validations:
+      required: false
